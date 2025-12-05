@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Three Tier App</title>
+</head>
+<body>
+    <h1>Welcome to 3-Tier Architecture!</h1>
+    <p>Frontend connected to Backend API</p>
+    <button onclick="callAPI()">Call Backend</button>
+
+    <p id="response"></p>
+
+    <script>
+        function callAPI() {
+            fetch("http://localhost:3000/")
+                .then(res => res.text())
+                .then(data => document.getElementById("response").innerHTML = data);
+        }
+    </script>
+</body>
+</html>
+
